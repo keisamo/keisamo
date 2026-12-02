@@ -44,3 +44,5 @@ Report vulnerabilities privately: https://github.com/keisamo/keisamo/security/ad
 - Website: https://keisamo.com
 - Telegram: https://t.me/keisamo
 - Methodology: https://keisamo.com/methodology/
+
+- Methodology: [docs/methodology.md](docs/methodology.md)
