@@ -30,3 +30,17 @@ If an address or cluster is misattributed, open an issue with:
 ## Security
 
 Report vulnerabilities via https://keisamo.com/.well-known/security.txt
+## Data corrections
+
+Open an issue: https://github.com/keisamo/keisamo/issues
+Include the address, what is wrong and supporting evidence.
+
+## Security
+
+Report vulnerabilities privately: https://github.com/keisamo/keisamo/security/advisories/new
+
+## Links
+
+- Website: https://keisamo.com
+- Telegram: https://t.me/keisamo
+- Methodology: https://keisamo.com/methodology/
